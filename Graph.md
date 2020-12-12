@@ -40,6 +40,25 @@ The graph composed of two fields:
 1. nodes - keep all the nodes of the graph in hashmap.
 2. edges - keep all the edges of the graph in hashmap 
 
-In graph class have some 
+In graph class have some important operations:
+
+```
+addNode
+```
+
+The fuction allow yow to add nodes to the graph, every node with specific ID, they will keep in hashmap according to their key.
+
+```
+connect
+```
+
+The fuction allow you to connect between two node, you need to put positive weight to the edge and to determine direct for her.
+
+```
+removeNode
+```
+
+The function allow you to enter node and automatically the function remove all the edges the dependent on her .
+
 
 
