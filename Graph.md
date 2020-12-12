@@ -1,7 +1,38 @@
-## Graph
+## [Graph](https://github.com/EN555/ex2/blob/master/api/api/DWGraph_DS.java)
 
-### Node
+The graph is directed weighted graph, it's mean that all the edges are direct and for every 
+edge have weight.
 
-### Edge
+For example:
 
-### Graph
+![image](https://user-images.githubusercontent.com/61500507/101994684-d5080680-3ccc-11eb-83d4-8457d5b0299c.png)
+
+
+The Graph class composed of two classes:
+
+### [Node](https://github.com/EN555/ex2/blob/master/api/api/Node.java)
+
+The node class contains six parameters:
+1. key - represent the specific ID of cuurent node.
+2. tag - local sighns for specific goals.
+3. info - local sighns for specific goals.
+4. location - the location of node contains (x,y,z) in the graph.
+5. weight - local sighns for specific goals.
+6. neighbors - nodes that have edge from the cuurent node to another node.
+
+All the operation on the node need to do from the graph class. 
+
+### [Edge](https://github.com/EN555/ex2/blob/master/api/api/Edge.java)
+
+The edge class contains five parameters:
+1. src - the node that the edge start from.
+2. dest - the node that the edge connect with her.
+3. weight - the weight of th cuurent edge.
+4. info - local sign for algorithms.
+5. tag - local sign for algorithms.
+
+All the operation on the edge need to do from the graph class. 
+
+
+
+
