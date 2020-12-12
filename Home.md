@@ -1,1 +1,15 @@
-Welcome to the ex2 wiki!
+## Pokeman Game
+
+The main goal of the project is to create game "pokeman game".
+
+The game composed of two players:
+
+> The pokeman:
+
+On the directed wieghted graph The server scatter pokemans randomly, for every pokeman have value (e.g. almost that the valeu of the pokeman most high so you prefer to eat him).
+
+> The agent:
+
+The server give yon in every level specific number of agents and you need to eat with them the pokemans, the server will kept the sum of the value of all the pokemans and the numbers that you call to the server.
+
+**The Practise is** to minimize the moves calls to the server and maximize the value that you eat in given time , you need to find the adapt algorithm taht will execute it at minimum time.
