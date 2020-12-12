@@ -36,9 +36,10 @@ All the operation on the edge need to do from the graph class.
 ### The Graph
 
 The graph composed of two fields:
-```
+
 1. nodes - keep all the nodes of the graph in hashmap.
 2. edges - keep all the edges of the graph in hashmap 
-```
+
+In graph class have some 
 
 
