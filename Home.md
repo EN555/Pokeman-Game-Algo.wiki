@@ -2,6 +2,9 @@
 
 The main goal of the project is to create game "pokeman game".
 
+![image](https://user-images.githubusercontent.com/61500507/101995642-249e0080-3cd4-11eb-868a-bdff06d9ca69.png)
+
+
 The game composed of two players:
 
 > The pokeman:
