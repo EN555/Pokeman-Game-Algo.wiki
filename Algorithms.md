@@ -30,6 +30,9 @@ The algoritm using at dfs algorithm. for two check if the graph is connected he 
 Save
 ```
 
+The function generate Json file from the graph that in the class, the json will contain all the edges in array and after that all the nodes in array.
+
+
 ```
 load
 ```
