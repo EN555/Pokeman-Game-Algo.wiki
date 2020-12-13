@@ -10,6 +10,7 @@ For example:
 
 The Graph class composed of two classes:
 
+***
 ### [Node](https://github.com/EN555/ex2/blob/master/api/api/Node.java)
 
 The node class contains six parameters:
@@ -21,6 +22,7 @@ The node class contains six parameters:
 6. neighbors - nodes that have edge from the cuurent node to another node.
 
 All the operation on the node need to do from the graph class. 
+***
 
 ### [Edge](https://github.com/EN555/ex2/blob/master/api/api/Edge.java)
 
@@ -33,6 +35,7 @@ The edge class contains five parameters:
 
 All the operation on the edge need to do from the graph class. 
 
+***
 ### The Graph
 
 The graph composed of two fields:
@@ -46,16 +49,16 @@ In graph class have some important operations:
 addNode
 ```
 
-The fuction allow yow to add nodes to the graph, every node with specific ID, they will keep in hashmap according to their key.
+The fuction allow yow to add nodes to the graph, every node with specific ID, they will keep in hashmap according to their key, the class will keep al the nodes in hashmap <Integer,Node>, the integer represent the ID of the key, and the Node that have this key. 
 
 ```
 connect
 ```
 
-The fuction allow you to connect between two node, you need to put positive weight to the edge and to determine direct for her.
+The fuction allow you to connect between two node, you need to put positive weight to the edge and to determine direct for the edge, the function will create the edge automatically and update every node in their neighbor, the new edge will keep in hashmap <String,edge_data> , the String represent the src of the edge and her destination, it's look like that "src,dest" , and the edge that represent this src and destination.
 
 ```
 removeNode
 ```
 
-The function allow you to enter node and automatically the function remove all the edges the dependent on her .
+The function allow you to enter node and automatically the function remove all the edges the dependent on her, the function will update the hashmap of the edges and the nodes class, and the function at the end of the proccess will return the node that removed.
