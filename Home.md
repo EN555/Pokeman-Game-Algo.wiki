@@ -24,4 +24,20 @@ The server give yon in every level specific number of agents and you need to eat
 
 The agent represent as the red players.
 
-**The Practise is** to minimize the moves calls to the server and maximize the value that you eat in given time , you need to find the adapt algorithm taht will execute it at minimum time.
+**The Practise is** to minimize the moves calls to the server and maximize the value that you eat in given time , you need to find the adapt algorithm that will execute it at minimum time.
+
+The construction of the project:
+
+### Graph:
+At the first part we create directed weighted graph that all the game execute on him.
+
+### Game:
+The second part divide to two parts:
+
+The logicl game:
+Conceptually all the game can execute at logical level, you only need to find strategic to eat atmost pokemans at minmum time, so we used dijkstra and etc.
+
+The graphic game:
+
+The game have Graphic interface that you can se all the movements of the agents and pokemans.
+
