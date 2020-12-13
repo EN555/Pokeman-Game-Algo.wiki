@@ -22,28 +22,27 @@ For every pokemans have differebt value, and in the game you eat different pokem
 In every different time you can call to the server to move the agent do different destination, the server count your calls and at the end of the game will return the number of calls, the goal is to less than 10 class in second.
 
 
-Game Level | Grade | Movements
---- | --- | ---
-0 | `178` | `121` 
-1 |  |  |
-2 |  |  |
-3 |  |  |
-4 |  |  |
-5 |  |  |
-6 |  |  |
-7 |  |  |
-8 |  |  |
-9 |  |  |
-10 |  |  |
-11 |  |  |
-12 |  |  |
-13 |  |  |
-14 |  |  |
-15 |  |  |
-16 |  |  |
-17 |  |  |
-18 |  |  |
-19 |  |  |
-20 |  |  |
-21 |  |  |
-22 |  |  |
+| Game Level | Grade | Movements|
+| ---------- |:-----:| --------:|
+| 0 | `178`  | `121` |          | 
+| 1 |        |       |          | 
+| 2 |        |       |          | 
+| 3 |        |       |          | 
+| 4 |        |       |          | 
+| 5 |        |       |          | 
+| 6 |        |       |          | 
+| 7 |        |       |          | 
+| 8 |        |       |          | 
+| 9 |        |       |          | 
+| 10|        |       |          | 
+| 11|        |       |          | 
+| 12|        |       |          | 
+| 13|        |       |          | 
+| 14|        |       |          | 
+| 15|        |       |          | 
+| 16|        |       |          | 
+| 18|        |       |          | 
+| 19|        |       |          | 
+| 20|        |       |          | 
+| 21|        |       |          | 
+| 22|        |       |          | 
