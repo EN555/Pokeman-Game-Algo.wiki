@@ -8,5 +8,6 @@ After that the game will start to run, you can see the agents in res color and t
 
 ![image](https://user-images.githubusercontent.com/61500507/102006600-f3045400-3d2a-11eb-866c-28cbf18e1232.png)
 
-Have games that have more than one agents so in the panel will appear in every moment the sum of the grade of the specific agent.
+Have games that have more than one agents so in the panel will appear in every moment the sum of the grade of the specific agent, for every agent have the ID, and in right to the ID have the grade of this agent.
 
+![image](https://user-images.githubusercontent.com/61500507/102006660-57271800-3d2b-11eb-8e64-a6ff5ea16a3e.png)
