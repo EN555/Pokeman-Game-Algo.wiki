@@ -4,6 +4,16 @@ For to use in the class you need to init the class with specific graph and after
 The class contain some algorithms:
 
 ```
+copy
+```
+
+the function do deep copy for graph, the new graph will be in other place in the memory of the computer, but the ID and all the rest parameters of the parameters of the node will stay same as the original graph.
+
+The function first move on all the nodes of the graph and create same new node with same parameters, after that the function move on all the edges and do connect on all the edges, and it's automatically update at the new nodes.
+
+The run Time of the function is O(V+E).
+
+```
 Shortest path Distance
 ```
 
