@@ -6,3 +6,7 @@ For to start the game you need to enter your **ID** that the server will keep yo
 
 After that the game will start to run, you can see the agents in res color and the pokemand in yellow color, after every eaten pokemans new pokemans will appaer in unknown location and the agent will try to eat him.
 
+![image](https://user-images.githubusercontent.com/61500507/102006600-f3045400-3d2a-11eb-866c-28cbf18e1232.png)
+
+Have games that have more than one agents so in the panel will appear in every moment the sum of the grade of the specific agent.
+
