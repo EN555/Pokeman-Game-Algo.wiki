@@ -28,16 +28,19 @@ The agent represent as the red players.
 
 The construction of the project:
 
-### Graph:
+> The Graph:
+
 At the first part we create directed weighted graph that all the game execute on him.
 
-### Game:
+> The Game:
+
 The second part divide to two parts:
 
-The logicl game:
+**Logical Game:**
+
 Conceptually all the game can execute at logical level, you only need to find strategic to eat atmost pokemans at minmum time, so we used dijkstra and etc.
 
-The graphic game:
+**Game Visualization:**
 
 The game have Graphic interface that you can se all the movements of the agents and pokemans.
 
