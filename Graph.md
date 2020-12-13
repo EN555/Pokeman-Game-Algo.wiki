@@ -59,6 +59,3 @@ removeNode
 ```
 
 The function allow you to enter node and automatically the function remove all the edges the dependent on her .
-
-
-
