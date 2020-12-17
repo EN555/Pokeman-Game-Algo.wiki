@@ -11,7 +11,7 @@ the function do deep copy for graph, the new graph will be in other place in the
 
 The function first move on all the nodes of the graph and create same new node with same parameters, after that the function move on all the edges and do connect on all the edges, and it's automatically update at the new nodes.
 
-The run Time of the function is O(V+E).
+The run Time of the function is O(|V|+|E|).
 
 ```
 Shortest path Distance
@@ -19,7 +19,7 @@ Shortest path Distance
 
 The algoritm using at dijkstra algorithm. the algorithm using at priority queue to keep all the places that the algorithm visit them and after that finish to move on all the neighbors he poll the next with minimum weight. After that the algorithm move on all the graph (e.g. on all the edges and on all the vertices),the algorithm return the minimum distance to reach the destination. 
 
-The run Time of the algorithm is O(V+E).
+The run Time of the algorithm is O(|E|+|V|log|V|).
 
 ```
 Shortest path
@@ -27,7 +27,7 @@ Shortest path
 
 The algoritm using at dijkstra algorithm, but we add him hashmap that keep all the parents of the cuurent node the hashmap composed of <Integer , Node>, the integer represent the best way to come from (e.g. the best node ID) to this current node and recursively until that he reach to the dest, it's add O(n) time to move on all the hashmap after that dikjstra move on.
 
-The run Time of the algorithm is O(V+E).
+The run Time of the algorithm is O(|V|+|E|).
 
 ```
 Connected
